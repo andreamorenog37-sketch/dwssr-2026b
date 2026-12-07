@@ -1,8 +1,8 @@
-const users = [ 
-    {id:1, name:"Andrea" },
-    {id:2, name:"Hola" },
-    {id:3, name:"Carolina" }
-]
-export default function findAllUsers(){
-    return users
+const users = [
+  { id: 1, name: "Ada Lovelace" },
+  { id: 2, name: "Grace Hopper" },
+];
+
+export function findAllUsers() {
+  return users;
 }
