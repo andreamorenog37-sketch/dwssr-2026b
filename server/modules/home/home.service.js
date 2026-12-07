@@ -1,4 +1,4 @@
-export function getHomeViewModel() {
-  return { title: "Express" };
-}
 
+export function getHomeViewModel() {
+  return { title: "✍️ ProjNotes" };
+}

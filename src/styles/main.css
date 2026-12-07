@@ -1,24 +1,8 @@
 @import "tailwindcss";
-/*
-*/
+
+/* Establece la fuente de las clases */
 @source "../../server/views/**/*.hbs";
-/* 
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
-  background-color: #f8f9fa;
+/* Importa el plugin de DaisyUI */
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
 }
-*/
-
-/* Agregamos una clase personalizada para "HOLA MAMARRE" */
-/*
-.mamarre {
-  font-size: 2.2rem;
-  font-weight: bold;
-  color: #ff007f; /* Color rosa neón 
-  }*/
-
-  p{
-    margin-top: 10px;
-  }
-  
