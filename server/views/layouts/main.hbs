@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html data-theme="dwssr">
-
 <head>
-  <title>{{title}}</title>
+  <title>✍️ ProjNotes</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
 </head>
 
 <body>
+  <!-- Barra de navegación -->
   <!-- Barra de navegación -->
   <nav class="navbar bg-primary text-primary-content shadow-md">
     <div class="navbar-start">
@@ -23,14 +21,20 @@
       </ul>
     </div>
   </nav>
-
   <!-- Contenido principal -->
   <main class="p-8">
-    {{{body}}}
+    <div class="view-spacing">
+      <h1 class="text-5xl font-bold">
+        ✍️ ProjNotes
+      </h1>
+      <p class="mt-4">
+        Una app para escribir tus ideas de proyectos
+        y organizarlas de manera eficiente.
+      </p>
+    </div>
   </main>
 
-  {{!-- Carga los assets de Vite (CSS y JS) --}}
-  {{{viteAssets}}}
-</body>
+  <script type="module" src="http://localhost:5173/@vite/client"></script>
+  <script type="module" src="http://localhost:5173/main.js"></script>
 
-</html>
+</body>
